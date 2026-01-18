@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "taskmanager-tactigo",
+          "appId": "1:28291285630:android:fa7327aac40b5d3bae0e2f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "taskmanager-tactigo",
+          "configurations": {
+            "android": "1:28291285630:android:fa7327aac40b5d3bae0e2f",
+            "web": "1:28291285630:web:9a119bc34c10e92aae0e2f"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

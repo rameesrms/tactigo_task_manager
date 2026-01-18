@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28291285630",
+    "project_id": "taskmanager-tactigo",
+    "storage_bucket": "taskmanager-tactigo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28291285630:android:fa7327aac40b5d3bae0e2f",
+        "android_client_info": {
+          "package_name": "app.tactigointeractive.todo.tactigo_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgl08Y7poQQqUlUqj12yVt7BR5j9bPgUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
