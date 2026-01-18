@@ -16,4 +16,13 @@ class UserProvider extends ChangeNotifier {
             .map((d) => UserProfile.fromMap(d.id, d.data()))
             .toList());
   }
+
+  Stream<List<UserProfile>> getAllUsers() {
+    return FirebaseFirestore.instance
+        .collection("users")
+        .snapshots()
+        .map((snap) => snap.docs
+            .map((d) => UserProfile.fromMap(d.id, d.data()))
+            .toList());
+  }
 }
